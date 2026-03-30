@@ -1,0 +1,51 @@
+/* 전체 컨테이너 */
+.member-container {
+    max-width: 500px;
+    margin: 30px auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: 'Malgun Gothic', sans-serif;
+}
+
+/* 헤더 스타일 */
+.member-header {
+    display: flex;
+    background-color: #4A90E2;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.header-item {
+    flex: 1; /* 가로 비율을 동일하게 */
+    padding: 12px;
+}
+
+/* 데이터 줄(Row) 스타일 */
+.member-row {
+    display: flex;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+
+.member-row:last-child {
+    border-bottom: none;
+}
+
+.member-row:hover {
+    background-color: #f9f9f9;
+}
+
+/* 개별 데이터 스타일 */
+.member-data {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    color: #333;
+}
+
+/* 이름만 별도로 강조하고 싶다면 */
+.member-data.name {
+    font-weight: 500;
+}

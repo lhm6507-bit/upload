@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4f6f8;
+}
+
+.container{
+    width:400px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.title{
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 10px;
+    border-bottom:1px solid #eee;
+}
+
+.row:nth-child(even){
+    background:#f9f9f9;
+}
+
+.name{
+    font-weight:bold;
+    color:#333;
+}
+
+.age{
+    color:#666;
+}
